@@ -1,0 +1,1611 @@
+Latitude,Longitude,Sample Date,Total Alkalinity,variable,lower_fence,upper_fence,Electrical Conductance,Dissolved Reactive Phosphorus
+-30.534167,24.961944,,358.61,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,,358.766,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-33.980556,21.653333,,361.109,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,2011-05-11,343.996,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,2011-02-12,346.847,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,2011-06-12,350.432,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,,345.967,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,2012-02-03,345.221,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-31.000833,26.353056,,349.798,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-28.44555556,32.325,2012-08-08,360.812,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,2012-12-06,346.206,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-31.000833,26.353056,2012-12-06,361.492,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-27.363611,31.783333,,354.122,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,,361.676,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,2012-12-10,358.855,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.658056,25.973333,2012-09-11,342.633,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-33.38056,19.30167,,353.939,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-31.000833,26.353056,2013-12-07,348.792,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-31.000833,26.353056,2013-06-09,355.946,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-27.398611,26.614722,2013-12-12,342.102,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-29.033333,23.983333,,355.0,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-26.648056,27.089444,2014-10-07,357.533,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2011-08-09,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2011-07-10,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2011-04-11,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2011-02-12,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,,359.101,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,,346.54,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2014-06-11,346.54,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2014-04-12,346.54,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2015-08-01,346.54,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-30.534167,24.961944,2014-11-09,346.54,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-26.98472222,26.63227778,2014-02-10,358.0,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-31.000833,26.353056,,344.869,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-34.02861,22.22222,2013-07-01,352.55,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-28.44555556,32.325,,344.992,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-28.44555556,32.325,,354.437,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-28.44555556,32.325,,357.501,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-28.44555556,32.325,,357.501,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-24.034167,31.123611,,342.848,Total Alkalinity,-115.81750000000002,341.85850000000005,,
+-22.225556,29.990556,,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1475.0,
+-34.065833,20.404167,2012-10-01,,Electrical Conductance,-521.875,1421.925,1482.0,
+-34.065833,20.404167,,,Electrical Conductance,-521.875,1421.925,1430.0,
+-29.033333,23.983333,2011-07-09,,Electrical Conductance,-521.875,1421.925,1451.0,
+-29.033333,23.983333,2011-08-09,,Electrical Conductance,-521.875,1421.925,1503.0,
+-24.925278,29.324444,,,Electrical Conductance,-521.875,1421.925,1466.0,
+-29.033333,23.983333,,,Electrical Conductance,-521.875,1421.925,1435.0,
+-24.925278,29.324444,,,Electrical Conductance,-521.875,1421.925,1431.0,
+-34.065833,20.404167,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1480.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1494.0,
+-24.925278,29.324444,,,Electrical Conductance,-521.875,1421.925,1431.0,
+-24.925278,29.324444,2013-02-07,,Electrical Conductance,-521.875,1421.925,1469.0,
+-24.925278,29.324444,,,Electrical Conductance,-521.875,1421.925,1459.22,
+-29.033333,23.983333,,,Electrical Conductance,-521.875,1421.925,1503.5,
+-28.116667,26.725278,2012-08-05,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.376944,24.303056,2012-10-05,,Electrical Conductance,-521.875,1421.925,1424.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1456.0,
+-28.1175,26.719444,2012-04-07,,Electrical Conductance,-521.875,1421.925,1437.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-34.065833,20.404167,,,Electrical Conductance,-521.875,1421.925,1462.0,
+-28.1175,26.719444,2012-12-12,,Electrical Conductance,-521.875,1421.925,1449.0,
+-34.405833,19.600556,,,Electrical Conductance,-521.875,1421.925,1491.0,
+-28.376944,24.303056,2013-12-03,,Electrical Conductance,-521.875,1421.925,1428.0,
+-24.925278,29.324444,,,Electrical Conductance,-521.875,1421.925,1469.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1423.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1462.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1501.0,
+-32.94583,18.33667,,,Electrical Conductance,-521.875,1421.925,1459.0,
+-29.033333,23.983333,,,Electrical Conductance,-521.875,1421.925,1462.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1455.0,
+-22.225556,29.990556,,,Electrical Conductance,-521.875,1421.925,1451.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1477.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1441.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1475.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1475.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1475.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1475.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1480.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1480.0,
+-29.033333,23.983333,,,Electrical Conductance,-521.875,1421.925,1466.29,
+-28.116667,26.725278,2013-05-12,,Electrical Conductance,-521.875,1421.925,1455.0,
+-28.116667,26.725278,2012-09-05,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.116667,26.725278,2012-06-06,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.116667,26.725278,2012-04-07,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.116667,26.725278,2012-01-08,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1501.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1455.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1477.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1477.0,
+-28.116667,26.725278,2014-09-09,,Electrical Conductance,-521.875,1421.925,1465.0,
+-28.116667,26.725278,2014-10-11,,Electrical Conductance,-521.875,1421.925,1470.5,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,2015-09-06,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,2015-12-08,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,2015-08-09,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,2015-03-11,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.116667,26.725278,2015-10-11,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1440.0,
+-28.116667,26.725278,2014-06-01,,Electrical Conductance,-521.875,1421.925,1441.385,
+-24.925278,29.324444,,,Electrical Conductance,-521.875,1421.925,1459.22,
+-27.902778,24.615556,,,Electrical Conductance,-521.875,1421.925,1484.0,
+-33.897778,20.012778,,,Electrical Conductance,-521.875,1421.925,1505.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,2013-11-04,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,2013-09-05,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,2013-04-07,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,2013-01-08,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,2013-12-09,,Electrical Conductance,-521.875,1421.925,1428.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1441.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,2015-08-10,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,2015-05-11,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,2015-03-12,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1506.0,
+-28.1175,26.719444,2014-07-04,,Electrical Conductance,-521.875,1421.925,1457.0,
+-28.116667,26.725278,2014-07-04,,Electrical Conductance,-521.875,1421.925,1449.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1435.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1432.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1493.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1498.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1430.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1463.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1458.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1462.0,
+-29.033333,23.983333,2012-11-01,,Electrical Conductance,-521.875,1421.925,1503.5,
+-29.033333,23.983333,,,Electrical Conductance,-521.875,1421.925,1503.5,
+-29.033333,23.983333,,,Electrical Conductance,-521.875,1421.925,1503.5,
+-28.1175,26.719444,2014-06-05,,Electrical Conductance,-521.875,1421.925,1448.0,
+-34.405833,19.600556,,,Electrical Conductance,-521.875,1421.925,1472.0,
+-27.902778,24.615556,2014-05-06,,Electrical Conductance,-521.875,1421.925,1484.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1466.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1446.0,
+-30.534167,24.961944,2015-08-01,,Electrical Conductance,-521.875,1421.925,1489.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1448.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1457.0,
+-28.116667,26.725278,2014-01-09,,Electrical Conductance,-521.875,1421.925,1465.0,
+-28.376944,24.303056,2014-11-09,,Electrical Conductance,-521.875,1421.925,1442.0,
+-27.935,26.126667,,,Electrical Conductance,-521.875,1421.925,1439.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1434.0,
+-26.98472222,26.63227778,2014-02-10,,Electrical Conductance,-521.875,1421.925,1484.0,
+-28.116667,26.725278,2014-08-10,,Electrical Conductance,-521.875,1421.925,1450.0,
+-28.376944,24.303056,2014-09-10,,Electrical Conductance,-521.875,1421.925,1504.0,
+-32.94583,18.33667,,,Electrical Conductance,-521.875,1421.925,1454.0,
+-28.116667,26.725278,2014-05-11,,Electrical Conductance,-521.875,1421.925,1470.5,
+-28.376944,24.303056,2014-06-11,,Electrical Conductance,-521.875,1421.925,1441.0,
+-29.033333,23.983333,,,Electrical Conductance,-521.875,1421.925,1436.0,
+-28.116667,26.725278,2015-10-02,,Electrical Conductance,-521.875,1421.925,1430.0,
+-34.405833,19.600556,,,Electrical Conductance,-521.875,1421.925,1442.0,
+-28.376944,24.303056,2015-09-04,,Electrical Conductance,-521.875,1421.925,1435.0,
+-28.116667,26.725278,,,Electrical Conductance,-521.875,1421.925,1428.0,
+-34.405833,19.600556,,,Electrical Conductance,-521.875,1421.925,1491.0,
+-34.405833,19.600556,,,Electrical Conductance,-521.875,1421.925,1491.0,
+-34.405833,19.600556,,,Electrical Conductance,-521.875,1421.925,1484.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1465.0,
+-34.405833,19.600556,,,Electrical Conductance,-521.875,1421.925,1493.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1425.0,
+-28.1175,26.719444,2015-02-06,,Electrical Conductance,-521.875,1421.925,1445.0,
+-34.02861,22.22222,2015-02-06,,Electrical Conductance,-521.875,1421.925,1442.0,
+-28.376944,24.303056,2015-04-06,,Electrical Conductance,-521.875,1421.925,1468.0,
+-28.376944,24.303056,,,Electrical Conductance,-521.875,1421.925,1465.0,
+-34.065833,20.404167,,,Electrical Conductance,-521.875,1421.925,1429.0,
+-28.376944,24.303056,2015-02-07,,Electrical Conductance,-521.875,1421.925,1506.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,2011-12-10,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,2011-09-11,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1482.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1462.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1462.0,
+-33.464444,18.740556,2013-11-09,,Electrical Conductance,-521.875,1421.925,1462.0,
+-33.464444,18.740556,2013-09-10,,Electrical Conductance,-521.875,1421.925,1462.0,
+-33.464444,18.740556,2013-06-11,,Electrical Conductance,-521.875,1421.925,1462.0,
+-33.464444,18.740556,,,Electrical Conductance,-521.875,1421.925,1462.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1439.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1504.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1501.0,
+-27.902778,24.615556,,,Electrical Conductance,-521.875,1421.925,1459.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1461.0,
+-34.065833,20.404167,,,Electrical Conductance,-521.875,1421.925,1430.0,
+-28.1175,26.719444,,,Electrical Conductance,-521.875,1421.925,1476.0,
+-28.1175,26.719444,2015-12-11,,Electrical Conductance,-521.875,1421.925,1487.0,
+-24.034167,31.123611,,,Electrical Conductance,-521.875,1421.925,1500.0,
+-26.861111,28.884722,2011-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-27.356667,27.286389,2011-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-27.01011111,26.69808333,2011-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-25.127778,27.628889,2011-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2011-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.98472222,26.63227778,2011-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-28.141944,26.417778,2011-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-27.398611,26.614722,2011-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-26.970278,27.211111,2011-05-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,117.0
+-27.00222,28.76528,2011-06-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-27.02314,28.59389,2011-06-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-27.356667,27.286389,2011-10-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-27.01011111,26.69808333,2011-11-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.98472222,26.63227778,2011-11-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-27.398611,26.614722,2011-11-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-27.671111,27.236944,,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-25.127778,27.628889,2011-01-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2011-01-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.98472222,26.63227778,2011-08-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-29.658056,25.973333,2011-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,156.0
+-27.495556,26.074722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,145.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,153.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-27.398611,26.614722,2011-01-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-29.160278,26.573333,2011-01-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,153.0
+-26.98472222,26.63227778,2011-08-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-27.398611,26.614722,2011-08-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-29.160278,26.573333,2011-08-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,153.0
+-26.970278,27.211111,2011-09-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-28.883333,27.89,2011-09-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,157.0
+-30.534167,24.961944,2011-11-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-30.534167,24.961944,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-24.058889,31.237222,2011-06-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-24.034167,31.123611,2011-06-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.880278,26.965,2011-06-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.861111,28.884722,2011-11-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-26.970278,27.211111,2011-11-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-27.356667,27.286389,2011-11-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-27.01011111,26.69808333,2011-12-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-25.127778,27.628889,2011-12-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.98472222,26.63227778,2011-12-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.495556,26.074722,2011-12-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.495556,26.074722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-25.99136,27.84208,2011-02-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-27.937778,31.209444,2011-05-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-26.861111,28.884722,2011-09-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-25.127778,27.628889,2011-10-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2011-10-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-24.034167,31.123611,2011-10-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.98472222,26.63227778,2011-10-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-30.534167,24.961944,,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,172.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,177.0
+-25.127778,27.628889,2011-07-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-27.169444,29.233889,2011-07-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-26.880278,26.965,2011-08-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-24.034167,31.123611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-27.02314,28.59389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,143.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-26.73806,27.59194,2011-04-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-25.127778,27.628889,2011-05-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-27.671111,27.236944,2011-05-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,117.0
+-28.376944,24.303056,2011-07-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-25.99136,27.84208,2011-11-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.880278,26.965,2011-12-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-27.935,26.126667,,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-25.127778,27.628889,2011-02-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-27.398611,26.614722,2011-03-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-26.73806,27.59194,2011-07-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-25.99136,27.84208,2011-08-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-26.861111,28.884722,2011-08-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.880278,26.965,2011-09-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,146.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-25.99136,27.84208,2011-05-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-26.861111,28.884722,2011-05-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-27.398611,26.614722,2011-06-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,146.0
+-31.000833,26.353056,2011-09-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-26.970278,27.211111,2011-12-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,107.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-27.00222,28.76528,,,Dissolved Reactive Phosphorus,-47.0,105.0,,167.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-34.405833,19.600556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,108.0
+-26.861111,28.884722,2011-03-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-31.000833,26.353056,2011-07-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-25.127778,27.628889,2011-11-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.970278,27.211111,2011-11-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,2011-11-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-31.000833,26.353056,2011-12-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,2011-01-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-29.658056,25.973333,2011-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-31.000833,26.353056,2011-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-25.127778,27.628889,2011-08-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2011-08-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-33.38056,19.30167,2011-10-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-28.747778,31.745833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-27.573056,24.746389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-27.4275,28.525833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-31.000833,26.353056,2011-01-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-29.658056,25.973333,2011-02-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-25.127778,27.628889,2011-06-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2011-06-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-27.01011111,26.69808333,2011-07-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-26.970278,27.211111,2011-08-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,2011-08-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-27.01011111,26.69808333,2011-12-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-26.861111,28.884722,2011-12-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.73806,27.59194,2011-12-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,177.0
+-25.99136,27.84208,2012-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,116.0
+-26.861111,28.884722,2012-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.73806,27.59194,2012-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-26.45,28.085833,2012-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,167.0
+-27.671111,27.236944,2012-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-27.01011111,26.69808333,2012-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-25.127778,27.628889,2012-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2012-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.880278,26.965,2012-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-27.398611,26.614722,2012-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-26.970278,27.211111,2012-05-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.970278,27.211111,2012-09-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.880278,26.965,2012-10-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,116.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,188.0
+-31.000833,26.353056,2012-03-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,177.0
+-27.398611,26.614722,2012-06-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-27.671111,27.236944,2012-06-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-27.356667,27.286389,2012-06-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,172.0
+-27.01011111,26.69808333,2012-07-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-26.880278,26.965,2012-08-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-27.044444,27.005,2012-08-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,188.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-29.615556,27.065278,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,136.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,157.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,188.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-25.20639,27.558,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-31.000833,26.353056,2012-02-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,177.0
+-26.861111,28.884722,2012-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.45,28.085833,2012-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-28.376944,24.303056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-27.01011111,26.69808333,2012-10-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-25.127778,27.628889,2012-10-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.73806,27.59194,2012-10-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-27.398611,26.614722,2012-12-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-29.615556,27.065278,2012-12-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-27.573056,24.746389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.398611,26.614722,2012-03-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.970278,27.211111,2012-04-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.880278,26.965,2012-04-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.01011111,26.69808333,2012-07-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,116.0
+-26.73806,27.59194,2012-07-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-26.45,28.085833,2012-07-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-25.127778,27.628889,2012-08-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.970278,27.211111,2012-08-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.880278,26.965,2012-08-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.398611,26.614722,2012-09-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-27.38972222,26.46388889,2012-10-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,136.0
+-27.671111,27.236944,2012-10-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,153.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,172.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-26.73806,27.59194,2012-04-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-25.127778,27.628889,2012-05-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2012-05-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-27.398611,26.614722,2012-07-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.861111,28.884722,2012-11-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.5
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,117.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.5
+-25.681111,31.783333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-25.127778,27.628889,2012-03-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2012-03-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-28.1175,26.719444,2012-04-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-26.861111,28.884722,2012-10-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.880278,26.965,2012-10-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.5
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-27.398611,26.614722,2012-02-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-25.99136,27.84208,2012-06-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,121.0
+-26.880278,26.965,2012-07-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-27.398611,26.614722,2012-07-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.861111,28.884722,2012-08-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.5
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,130.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,167.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.970278,27.211111,2012-03-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.880278,26.965,2012-04-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.45,28.085833,2012-05-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-25.127778,27.628889,2012-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2012-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,130.0
+-26.970278,27.211111,2012-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-26.45,28.085833,2012-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-27.671111,27.236944,,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-26.861111,28.884722,2012-01-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.73806,27.59194,2012-01-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-26.45,28.085833,2012-01-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-27.398611,26.614722,2012-02-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,2012-03-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.45,28.085833,2012-08-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-25.127778,27.628889,2012-09-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,2012-09-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.970278,27.211111,2012-09-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.880278,26.965,2012-09-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-33.31388889,19.07472222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,121.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-26.970278,27.211111,2012-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-26.45,28.085833,2012-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-25.127778,27.628889,2012-06-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.39619444,27.08983333,2012-06-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-24.69514,27.40906,2012-06-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-27.398611,26.614722,2012-06-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.861111,28.884722,2012-08-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.880278,26.965,2012-08-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.861111,28.884722,2012-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.45,28.085833,2012-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,170.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-28.338333,31.373611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,172.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,174.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.45,28.085833,2012-03-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-25.127778,27.628889,2012-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.39619444,27.08983333,2012-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,170.0
+-24.69514,27.40906,2012-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.861111,28.884722,2012-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-27.02314,28.59389,2012-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-26.880278,26.965,2012-05-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-30.830556,26.921389,2012-06-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-33.38056,19.30167,2012-06-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,143.0
+-26.73806,27.59194,2012-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.45,28.085833,2012-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-27.01011111,26.69808333,2012-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-26.861111,28.884722,2012-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-26.880278,26.965,2012-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-25.127778,27.628889,2013-02-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.73806,27.59194,2013-03-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.970278,27.211111,2013-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-26.880278,26.965,2013-04-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.45,28.085833,2013-07-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-26.861111,28.884722,2013-08-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,108.0
+-26.880278,26.965,2013-08-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-25.20639,27.558,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,177.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,107.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-28.141944,26.417778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-24.058889,31.237222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.45,28.085833,2013-04-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.861111,28.884722,2013-05-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-29.160278,26.573333,2013-05-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.970278,27.211111,2013-06-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-29.160278,26.573333,2013-08-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-24.058889,31.237222,2013-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-26.970278,27.211111,2013-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.45,28.085833,2013-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.01011111,26.69808333,2013-12-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-25.127778,27.628889,2013-12-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,2013-12-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-26.880278,26.965,2013-12-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,136.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-28.141944,26.417778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-25.20639,27.558,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,121.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.73806,27.59194,2013-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.45,28.085833,2013-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.861111,28.884722,2013-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,121.0
+-26.880278,26.965,2013-06-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-29.160278,26.573333,2013-06-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-25.127778,27.628889,2013-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,2013-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.880278,26.965,2013-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-27.671111,27.236944,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-33.31388889,19.07472222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,156.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.73806,27.59194,2013-02-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-26.45,28.085833,2013-02-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-29.160278,26.573333,2013-02-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.861111,28.884722,2013-03-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-26.98472222,26.63227778,2013-03-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.671111,27.236944,2013-03-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.970278,27.211111,2013-04-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.880278,26.965,2013-04-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,107.0
+-25.127778,27.628889,2013-09-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,2013-09-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,136.0
+-29.160278,26.573333,2013-09-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.45,28.085833,2013-10-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-27.671111,27.236944,2013-10-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.861111,28.884722,2013-11-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.880278,26.965,2013-11-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,2013-11-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.45,28.085833,2013-06-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-25.127778,27.628889,2013-07-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,2013-07-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-26.98472222,26.63227778,2013-07-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-24.39619444,27.08983333,2013-08-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-26.970278,27.211111,2013-08-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-26.880278,26.965,2013-08-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,145.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-22.225556,29.990556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,181.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.73806,27.59194,2013-03-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.45,28.085833,2013-03-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-24.69514,27.40906,2013-04-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-26.970278,27.211111,2013-05-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-26.880278,26.965,2013-05-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.98472222,26.63227778,2013-05-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.970278,27.211111,2013-11-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,121.0
+-26.880278,26.965,2013-11-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.98472222,26.63227778,2013-11-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.73806,27.59194,2013-01-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.45,28.085833,2013-01-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-25.127778,27.628889,2013-03-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.880278,26.965,2013-03-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.98472222,26.63227778,2013-03-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.98472222,26.63227778,2013-04-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.45,28.085833,2013-08-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.880278,26.965,2013-09-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.98472222,26.63227778,2013-09-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.81048333,27.90955222,2013-10-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-33.501667,21.624167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.81048333,27.90955222,2013-07-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-27.398611,26.614722,2013-07-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-26.970278,27.211111,2013-08-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.98472222,26.63227778,2013-08-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.98472222,26.63227778,2013-12-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.398611,26.614722,2013-03-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-25.81048333,27.90955222,2013-04-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.880278,26.965,2013-04-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,2013-04-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.73806,27.59194,2013-09-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-25.127778,27.628889,2013-10-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,2013-10-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-26.880278,26.965,2013-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,2013-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-25.81048333,27.90955222,2013-02-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.98472222,26.63227778,2013-02-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.398611,26.614722,2013-02-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-26.970278,27.211111,2013-03-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-26.880278,26.965,2013-03-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.73806,27.59194,2013-07-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-25.127778,27.628889,2013-08-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,2013-08-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-26.861111,28.884722,2013-08-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.970278,27.211111,2013-10-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.880278,26.965,2013-11-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,2013-11-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,143.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,181.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-27.573056,24.746389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.73806,27.59194,2013-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.98472222,26.63227778,2013-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.01011111,26.69808333,2013-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.127778,27.628889,2013-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,2013-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-26.861111,28.884722,2013-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.98472222,26.63227778,2013-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.398611,26.614722,2013-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-26.970278,27.211111,2013-06-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.880278,26.965,2013-06-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-24.058889,31.237222,2013-07-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-27.01011111,26.69808333,2013-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.970278,27.211111,2013-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.880278,26.965,2013-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,2013-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.45963889,28.26430556,2013-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,107.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.45,28.085833,2013-02-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,108.0
+-25.127778,27.628889,2013-03-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-27.398611,26.614722,2013-03-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-27.01011111,26.69808333,2013-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.880278,26.965,2013-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,2013-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-31.000833,26.353056,2013-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-25.45963889,28.26430556,2013-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,2013-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-25.81048333,27.90955222,2013-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-28.116667,26.725278,,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-26.880278,26.965,2013-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,2013-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.356667,27.286389,2013-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.98472222,26.63227778,2013-12-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.398611,26.614722,2013-12-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,157.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.45,28.085833,2014-06-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,170.0
+-25.45963889,28.26430556,2014-07-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,2014-08-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.970278,27.211111,2014-08-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.880278,26.965,2014-08-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-08-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,134.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-24.058889,31.237222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,130.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,151.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-25.20639,27.558,,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-26.45,28.085833,2014-03-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-25.45963889,28.26430556,2014-04-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,2014-05-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-26.970278,27.211111,2014-05-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.880278,26.965,2014-05-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-05-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.98472222,26.63227778,2014-10-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.127778,27.628889,2014-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.970278,27.211111,2014-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-26.880278,26.965,2014-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,117.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,191.0
+-33.31388889,19.07472222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,107.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-28.116667,26.725278,,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,108.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.73806,27.59194,2014-03-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-27.356667,27.286389,2014-03-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-25.81048333,27.90955222,2014-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.861111,28.884722,2014-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,157.0
+-27.01011111,26.69808333,2014-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-26.880278,26.965,2014-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,2014-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.98472222,26.63227778,2014-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.01011111,26.69808333,2014-11-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-26.861111,28.884722,2014-11-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.880278,26.965,2014-11-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-11-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.034167,31.123611,2014-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-27.573056,24.746389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,169.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.495556,26.074722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-27.573056,24.746389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-25.81048333,27.90955222,2014-02-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.970278,27.211111,2014-03-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,2014-03-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-03-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.73806,27.59194,2014-07-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.98472222,26.63227778,2014-07-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.01011111,26.69808333,2014-08-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,130.0
+-25.127778,27.628889,2014-08-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.970278,27.211111,2014-08-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,175.0
+-26.880278,26.965,2014-08-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-08-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,156.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.671111,27.236944,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,2014-01-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.970278,27.211111,2014-01-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.880278,26.965,2014-01-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.970278,27.211111,2014-05-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,108.0
+-26.45,28.085833,2014-05-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-27.671111,27.236944,2014-05-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-25.127778,27.628889,2014-06-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-27.398611,26.614722,2014-06-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,107.0
+-27.4,26.624722,2014-06-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-31.554722,29.245556,2014-12-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-31.436944,20.474722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.5
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,159.0
+-25.127778,27.628889,2014-03-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-26.98472222,26.63227778,2014-05-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,2014-10-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,2014-11-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,164.0
+-24.034167,31.123611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-27.4,26.624722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,175.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,186.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,175.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,127.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-25.127778,27.628889,2014-01-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.98472222,26.63227778,2014-01-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.880278,26.965,2014-02-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,175.0
+-26.73806,27.59194,2014-07-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,181.0
+-26.45,28.085833,2014-07-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.98472222,26.63227778,2014-07-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,2014-08-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,2014-09-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.98472222,26.63227778,2014-09-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.4,26.624722,2014-09-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.970278,27.211111,2014-10-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,114.0
+-26.880278,26.965,2014-10-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,175.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-27.935,26.126667,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-28.058889,30.373611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-27.356667,27.286389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.45,28.085833,2014-04-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-29.160278,26.573333,2014-04-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-25.45963889,28.26430556,2014-05-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.81048333,27.90955222,2014-06-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-27.935,26.126667,2014-06-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.970278,27.211111,2014-11-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,131.0
+-26.45,28.085833,2014-11-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-26.98472222,26.63227778,2014-11-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.127778,27.628889,2014-12-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.98472222,26.63227778,2014-12-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,2014-12-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-27.4,26.624722,2014-12-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.935,26.126667,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.4,26.624722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-25.81048333,27.90955222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-27.671111,27.236944,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-26.45,28.085833,2014-01-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-26.880278,26.965,2014-02-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-27.935,26.126667,2014-02-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-25.45963889,28.26430556,2014-02-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-29.160278,26.573333,2014-03-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-26.970278,27.211111,2014-04-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.98472222,26.63227778,2014-05-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.98472222,26.63227778,2014-08-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-29.160278,26.573333,2014-08-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-27.398611,26.614722,2014-09-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-27.4,26.624722,2014-09-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.970278,27.211111,2014-10-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-26.880278,26.965,2014-10-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,2014-10-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-30.568333,29.422778,2014-10-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-30.570833,29.150556,2014-10-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,136.0
+-27.398611,26.614722,2014-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-31.000833,26.353056,2014-11-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,108.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-27.4,26.624722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,153.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.861111,28.884722,2014-01-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.98472222,26.63227778,2014-02-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-29.160278,26.573333,2014-06-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-30.568333,29.422778,2014-06-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-26.970278,27.211111,2014-08-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-27.01011111,26.69808333,2014-09-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-26.861111,28.884722,2014-09-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.98472222,26.63227778,2014-09-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.880278,26.965,2014-10-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-27.573056,24.746389,2014-10-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,138.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-27.4,26.624722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,159.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-28.058889,30.373611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-27.4,26.624722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,159.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.436111,31.982222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,121.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-34.405833,19.600556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,130.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.73806,27.59194,2014-03-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.861111,28.884722,2014-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.98472222,26.63227778,2014-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-28.141944,26.417778,2014-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-27.398611,26.614722,2014-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-29.160278,26.573333,2014-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-27.4,26.624722,2014-04-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-27.01011111,26.69808333,2014-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,181.0
+-26.970278,27.211111,2014-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.880278,26.965,2014-05-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-31.000833,26.353056,2014-06-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-25.99136,27.84208,2014-10-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.73806,27.59194,2014-11-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,2014-11-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,2014-11-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-25.45963889,28.26430556,2014-11-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,2014-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-26.861111,28.884722,2014-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.970278,27.211111,2014-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.880278,26.965,2014-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-27.5275,30.858056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,130.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-28.058889,30.373611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-30.77586667,29.03221667,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.970278,27.211111,2014-01-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-27.01011111,26.69808333,2014-02-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-26.861111,28.884722,2014-02-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.880278,26.965,2014-02-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,2014-02-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.98472222,26.63227778,2014-05-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.99136,27.84208,2014-08-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.861111,28.884722,2014-09-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-27.398611,26.614722,2014-09-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-25.45963889,28.26430556,2014-09-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,2014-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.970278,27.211111,2014-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.880278,26.965,2014-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,2014-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-28.058889,30.373611,2014-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-27.398611,26.614722,2014-11-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,160.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-22.43772222,31.07805556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.970278,27.211111,2015-05-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-27.01011111,26.69808333,2015-07-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-26.880278,26.965,2015-07-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.98472222,26.63227778,2015-07-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-31.000833,26.353056,2015-08-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-26.98472222,26.63227778,2015-09-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.970278,27.211111,2015-12-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,192.0
+-26.73806,27.59194,2015-12-01,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,116.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,150.0
+-27.38972222,26.46388889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,156.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,116.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-25.20639,27.558,,,Dissolved Reactive Phosphorus,-47.0,105.0,,163.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,147.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.99136,27.84208,2015-02-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.970278,27.211111,2015-02-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-26.98472222,26.63227778,2015-03-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,2015-03-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-25.45963889,28.26430556,2015-03-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,2015-04-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,177.0
+-26.970278,27.211111,2015-09-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,2015-10-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,177.0
+-25.20639,27.558,2015-10-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-24.69514,27.40906,2015-10-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.861111,28.884722,2015-10-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,149.0
+-26.98472222,26.63227778,2015-10-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.39619444,27.08983333,2015-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,140.0
+-27.38972222,26.46388889,2015-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-27.398611,26.614722,2015-11-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-23.658056,31.05,2015-12-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,180.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,139.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.970278,27.211111,2015-03-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-25.45963889,28.26430556,2015-03-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,2015-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.880278,26.965,2015-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.98472222,26.63227778,2015-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,2015-04-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-26.73806,27.59194,2015-05-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-26.970278,27.211111,2015-09-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,171.0
+-26.880278,26.965,2015-09-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.510278,28.351389,2015-09-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-26.73806,27.59194,2015-09-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-26.98472222,26.63227778,2015-09-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.01011111,26.69808333,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.861111,28.884722,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,121.0
+-26.98472222,26.63227778,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-28.141944,26.417778,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,167.0
+-28.1175,26.719444,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-31.396,29.2651,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-31.554722,29.245556,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,130.0
+-28.338333,31.373611,2015-10-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,108.0
+-28.1175,26.719444,2015-11-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-30.568333,29.422778,2015-11-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-29.161667,30.629722,2015-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-27.38972222,26.46388889,2015-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,120.0
+-28.1175,26.719444,2015-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-27.398611,26.614722,2015-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,182.0
+-31.000833,26.353056,2015-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-28.308889,31.9025,2015-12-03,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,107.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,159.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,159.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.436111,31.982222,,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-26.861111,28.884722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-33.897778,20.012778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.861111,28.884722,2015-01-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,146.0
+-25.127778,27.628889,2015-07-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.69514,27.40906,2015-07-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,185.0
+-26.73806,27.59194,2015-07-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-26.98472222,26.63227778,2015-08-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.01011111,26.69808333,2015-09-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.880278,26.965,2015-09-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,111.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-28.141944,26.417778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-28.1175,26.719444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,187.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.39619444,27.08983333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-27.937778,31.209444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,115.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-28.058889,30.373611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,152.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-28.141944,26.417778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,129.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.510278,28.351389,2015-04-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-25.127778,27.628889,2015-05-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.69514,27.40906,2015-05-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,161.0
+-28.338333,31.373611,2015-05-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-26.880278,26.965,2015-06-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-26.98472222,26.63227778,2015-06-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,133.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-33.870833,20.003333,2012-02-04,,Dissolved Reactive Phosphorus,-47.0,105.0,,113.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,136.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,116.0
+-33.870833,20.003333,2013-12-02,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-33.870833,20.003333,2013-03-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,165.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-33.870833,20.003333,2014-04-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,145.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-33.870833,20.003333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,106.0
+-33.870833,20.003333,2015-03-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,167.0
+-28.058889,30.373611,2015-10-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,128.0
+-26.880278,26.965,2015-11-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,178.0
+-29.160278,26.573333,2015-11-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-25.99136,27.84208,2015-12-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-26.45,28.085833,2015-12-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-26.98472222,26.63227778,2015-12-05,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,158.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,141.0
+-29.7775,29.470833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,112.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,144.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.510278,28.351389,2015-01-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-25.127778,27.628889,2015-02-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-24.69514,27.40906,2015-02-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-31.000833,26.353056,2015-03-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-31.5653,18.3306,2012-04-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,162.0
+-26.98472222,26.63227778,2015-09-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-29.160278,26.573333,2015-09-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-25.45963889,28.26430556,2015-09-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-33.38056,19.30167,2015-10-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,124.0
+-31.000833,26.353056,2015-11-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-27.356667,27.286389,2015-11-06,,Dissolved Reactive Phosphorus,-47.0,105.0,,155.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,2015-07-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-33.464444,18.740556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-33.464444,18.740556,2014-01-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,126.0
+-26.98472222,26.63227778,2015-09-07,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-29.160278,26.573333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.937778,31.209444,,,Dissolved Reactive Phosphorus,-47.0,105.0,,135.0
+-31.000833,26.353056,,,Dissolved Reactive Phosphorus,-47.0,105.0,,176.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.127778,27.628889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-26.45,28.085833,2015-03-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-29.160278,26.573333,2015-03-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-31.554722,29.245556,2015-03-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,125.0
+-31.104278,29.399722,2015-04-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,109.0
+-25.45963889,28.26430556,2015-04-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.98472222,26.63227778,2015-05-08,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.970278,27.211111,,,Dissolved Reactive Phosphorus,-47.0,105.0,,153.0
+-34.092222,21.295278,,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-24.183889,30.823889,,,Dissolved Reactive Phosphorus,-47.0,105.0,,194.0
+-27.935,26.126667,,,Dissolved Reactive Phosphorus,-47.0,105.0,,156.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-34.005833,22.351111,2015-01-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-25.45963889,28.26430556,2015-01-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-25.398889,31.610556,2015-03-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-29.160278,26.573333,2015-07-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,193.0
+-27.671111,27.236944,2015-08-09,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,195.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-29.641944,30.6875,,,Dissolved Reactive Phosphorus,-47.0,105.0,,179.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-34.250556,20.9925,,,Dissolved Reactive Phosphorus,-47.0,105.0,,142.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,116.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.73806,27.59194,2015-01-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-24.69514,27.40906,2015-06-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,145.0
+-30.568333,29.422778,2015-06-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,136.0
+-25.99136,27.84208,2015-12-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,145.0
+-26.73806,27.59194,2015-12-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.45,28.085833,2015-12-10,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,117.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.03611,30.99778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,184.0
+-25.20639,27.558,,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-24.69514,27.40906,,,Dissolved Reactive Phosphorus,-47.0,105.0,,145.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-25.20639,27.558,2015-03-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,122.0
+-26.73806,27.59194,2015-09-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-25.45963889,28.26430556,2015-10-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-26.880278,26.965,2015-11-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-27.398611,26.614722,2015-11-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-27.01011111,26.69808333,2015-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.98472222,26.63227778,2015-12-11,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-24.034167,31.123611,,,Dissolved Reactive Phosphorus,-47.0,105.0,,154.0
+-27.02314,28.59389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,118.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-33.38056,19.30167,,,Dissolved Reactive Phosphorus,-47.0,105.0,,159.0
+-27.398611,26.614722,2015-01-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-25.99136,27.84208,2015-07-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.73806,27.59194,2015-07-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.45,28.085833,2015-07-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-29.160278,26.573333,2015-07-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,189.0
+-26.880278,26.965,2015-08-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.45963889,28.26430556,2015-08-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,2015-09-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.98472222,26.63227778,2015-09-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
+-27.398611,26.614722,2015-10-12,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-26.510278,28.351389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,137.0
+-25.20639,27.558,,,Dissolved Reactive Phosphorus,-47.0,105.0,,119.0
+-27.02314,28.59389,,,Dissolved Reactive Phosphorus,-47.0,105.0,,146.0
+-27.398611,26.614722,,,Dissolved Reactive Phosphorus,-47.0,105.0,,123.0
+-33.897778,20.012778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,110.0
+-25.99136,27.84208,,,Dissolved Reactive Phosphorus,-47.0,105.0,,166.0
+-26.73806,27.59194,,,Dissolved Reactive Phosphorus,-47.0,105.0,,190.0
+-26.45,28.085833,,,Dissolved Reactive Phosphorus,-47.0,105.0,,173.0
+-26.880278,26.965,,,Dissolved Reactive Phosphorus,-47.0,105.0,,132.0
+-25.45963889,28.26430556,,,Dissolved Reactive Phosphorus,-47.0,105.0,,168.0
+-27.01011111,26.69808333,,,Dissolved Reactive Phosphorus,-47.0,105.0,,183.0
+-26.98472222,26.63227778,,,Dissolved Reactive Phosphorus,-47.0,105.0,,148.0
