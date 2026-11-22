@@ -22,18 +22,43 @@ def save(fig, name):
 def main():
     if not INPUT.exists():
         raise FileNotFoundError(f"Missing input dataset: {INPUT}")
+
     OUT.mkdir(parents=True, exist_ok=True)
     FIG.mkdir(parents=True, exist_ok=True)
 
+    # Load dataset
     df = pd.read_csv(INPUT)
+
+    # Validate required columns
     required = KEYS + TARGETS + ["pet"] + LANDSAT
     missing_cols = [c for c in required if c not in df.columns]
+
     if missing_cols:
         raise ValueError(f"Missing columns: {missing_cols}")
 
-    df["Sample Date"] = pd.to_datetime(df["Sample Date"], errors="coerce", dayfirst=True)
+    # Parse dates
+    raw_dates = df["Sample Date"].copy()
+
+    df["Sample Date"] = pd.to_datetime(
+        raw_dates,
+        format="%Y-%m-%d",
+        errors="coerce"
+    )
+
+    invalid_dates = df["Sample Date"].isna().sum()
+
+    print(f"Invalid dates: {invalid_dates}")
+
+    if invalid_dates > 0:
+        print("Invalid date examples:")
+        print(raw_dates.loc[df["Sample Date"].isna()].head(10))
+
+    # Convert numeric columns
     for col in TARGETS + ["pet"] + LANDSAT + ["Latitude", "Longitude"]:
         df[col] = pd.to_numeric(df[col], errors="coerce")
+
+    # Continue with EDA below
+
 
     # 1. Histograms of all three targets
     for target in TARGETS:

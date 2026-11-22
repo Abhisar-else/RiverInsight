@@ -2,7 +2,7 @@
 
 - Input: `D:\RiverInsight\data\processed\samples\ey_training_merged.csv`
 - Rows: 9,319; columns: 13
-- Invalid dates: 5477
+- Invalid dates: 0
 
 ## Target descriptive statistics
 
