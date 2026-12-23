@@ -1,0 +1,16 @@
+feature_set,target,model,training_rows,training_sites,model_path
+core,Total Alkalinity,Ridge,9319,162,models\baseline\core\Total_Alkalinity\Ridge.joblib
+core,Total Alkalinity,RandomForest,9319,162,models\baseline\core\Total_Alkalinity\RandomForest.joblib
+core,Total Alkalinity,ExtraTrees,9319,162,models\baseline\core\Total_Alkalinity\ExtraTrees.joblib
+core,Total Alkalinity,HistGradientBoosting,9319,162,models\baseline\core\Total_Alkalinity\HistGradientBoosting.joblib
+core,Total Alkalinity,XGBoost,9319,162,models\baseline\core\Total_Alkalinity\XGBoost.joblib
+core,Electrical Conductance,Ridge,9319,162,models\baseline\core\Electrical_Conductance\Ridge.joblib
+core,Electrical Conductance,RandomForest,9319,162,models\baseline\core\Electrical_Conductance\RandomForest.joblib
+core,Electrical Conductance,ExtraTrees,9319,162,models\baseline\core\Electrical_Conductance\ExtraTrees.joblib
+core,Electrical Conductance,HistGradientBoosting,9319,162,models\baseline\core\Electrical_Conductance\HistGradientBoosting.joblib
+core,Electrical Conductance,XGBoost,9319,162,models\baseline\core\Electrical_Conductance\XGBoost.joblib
+core,Dissolved Reactive Phosphorus,Ridge,9319,162,models\baseline\core\Dissolved_Reactive_Phosphorus\Ridge.joblib
+core,Dissolved Reactive Phosphorus,RandomForest,9319,162,models\baseline\core\Dissolved_Reactive_Phosphorus\RandomForest.joblib
+core,Dissolved Reactive Phosphorus,ExtraTrees,9319,162,models\baseline\core\Dissolved_Reactive_Phosphorus\ExtraTrees.joblib
+core,Dissolved Reactive Phosphorus,HistGradientBoosting,9319,162,models\baseline\core\Dissolved_Reactive_Phosphorus\HistGradientBoosting.joblib
+core,Dissolved Reactive Phosphorus,XGBoost,9319,162,models\baseline\core\Dissolved_Reactive_Phosphorus\XGBoost.joblib

@@ -1,27 +1,137 @@
-# Python
+# ==========================================
+# PYTHON
+# ==========================================
 __pycache__/
 *.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ==========================================
+# VIRTUAL ENVIRONMENTS
+# ==========================================
 .venv/
 venv/
+env/
+ENV/
+
+# ==========================================
+# ENVIRONMENT VARIABLES AND SECRETS
+# ==========================================
 .env
+.env.*
+!.env.example
+!.env.template
+
+*.pem
+*.key
+secrets.json
+credentials.json
+service-account*.json
+
+# ==========================================
+# JUPYTER
+# ==========================================
 .ipynb_checkpoints/
 
-# Data and generated artifacts
-data/raw/*
-data/processed/*
-!data/raw/README.md
-!data/processed/README.md
-models/*
-reports/generated/*
+# ==========================================
+# RAW DATA
+# Keep raw datasets out of Git
+# ==========================================
+/data/raw/*
+!/data/raw/README.md
+
+# ==========================================
+# PROCESSED DATA
+# Keep local datasets out of Git
+# ==========================================
+/data/processed/*
+!/data/processed/README.md
+
+# ==========================================
+# LARGE DATA AND DOWNLOAD ARCHIVES
+# ==========================================
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
 *.parquet
+*.feather
+*.arrow
 *.tif
 *.tiff
 *.nc
 *.h5
-*.zip
+*.hdf5
+*.grib
+*.grb
 
-# OS/editor
+# Zarr and other generated stores
+*.zarr/
+.zarr/
+
+# ==========================================
+# MODEL ARTIFACTS
+# ==========================================
+/models/*
+!/models/README.md
+
+*.pkl
+*.pickle
+*.joblib
+*.pt
+*.pth
+*.onnx
+
+# ==========================================
+# GENERATED REPORTS
+# ==========================================
+/reports/generated/
+
+# Generated row-level analysis data
+/reports/eda/outlier_records_iqr.csv
+
+# Temporary extraction and download files
+*.part
+*.partial
+*.tmp
+*.temp
+*.log
+
+# ==========================================
+# OPERATING SYSTEM
+# ==========================================
 .DS_Store
 Thumbs.db
+Desktop.ini
+
+# ==========================================
+# IDE AND EDITORS
+# ==========================================
 .vscode/
 .idea/
+*.swp
+*.swo
+
+# ==========================================
+# TEMPORARY FILES
+# ==========================================
+*.bak
+*.old
+*~
+
+
+# RiverInsight ANN local outputs
+reports/metrics/ann/ann_oof_predictions.csv
+models/ann/*.joblib
+# RiverInsight: keep sample-level predictions local
+reports/metrics/baseline/oof_predictions.csv
+reports/metrics/baseline/spatial_fold_assignments.csv
+reports/metrics/ann/ann_oof_predictions.csv
+
+# Local trained models
+models/ann/*.joblib

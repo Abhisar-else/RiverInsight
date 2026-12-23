@@ -1,0 +1,4 @@
+model,target,target_column,protocol,folds_completed,mean_fold_r2,std_fold_r2,mean_fold_mae,mean_fold_rmse,total_train_rows,total_test_rows,mean_iterations
+ANN_MLP_32_16,DRP,Dissolved Reactive Phosphorus,groupkfold_5_buffer_80km,5,-0.2059144936330323,0.09234900776437477,36.08384619583074,55.54719171621518,15383,9319,500.0
+ANN_MLP_32_16,EC,Electrical Conductance,groupkfold_5_buffer_80km,5,-0.7897001587365206,0.7502563049721919,329.82367853257836,428.96106015423794,15383,9319,500.0
+ANN_MLP_32_16,TA,Total Alkalinity,groupkfold_5_buffer_80km,5,-0.32339207400423226,0.2733969065489011,66.75353469892289,83.60387225997486,15383,9319,500.0

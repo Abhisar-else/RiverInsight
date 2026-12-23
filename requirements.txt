@@ -6,7 +6,6 @@ seaborn
 jupyter
 pytest
 python-dotenv
-ents extract · TXT
 # Extra packages for extract_features.py (Landsat and TerraClimate features from Planetary Computer).
 # Install into the same virtual environment as the rest of RiverInsight:
 #     pip install -r requirements-extract.txt

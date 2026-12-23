@@ -1,0 +1,32 @@
+{
+  "model": "sklearn.neural_network.MLPRegressor",
+  "architecture": [
+    32,
+    16
+  ],
+  "activation": "relu",
+  "solver": "adam",
+  "alpha": 0.001,
+  "learning_rate_init": 0.001,
+  "max_iter": 500,
+  "early_stopping": false,
+  "features": [
+    "Latitude",
+    "Longitude",
+    "year",
+    "month_sin",
+    "month_cos",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "targets": {
+    "TA": "Total Alkalinity",
+    "EC": "Electrical Conductance",
+    "DRP": "Dissolved Reactive Phosphorus"
+  },
+  "folds": 5,
+  "buffer_km": 80.0,
+  "seed": 42,
+  "dataset": "data\\processed\\samples\\ey_training_merged.csv",
+  "note": "Exploratory ANN baseline; compare using identical validation protocol. Scalers fit within each fold."
+}
