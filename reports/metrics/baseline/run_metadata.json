@@ -1,0 +1,39 @@
+{
+  "data_path": "data\\processed\\samples\\ey_training_merged.csv",
+  "rows": 9319,
+  "approximate_sites": 162,
+  "invalid_dates": 0,
+  "targets": [
+    "Total Alkalinity",
+    "Electrical Conductance",
+    "Dissolved Reactive Phosphorus"
+  ],
+  "algorithms": [
+    "Ridge",
+    "RandomForest",
+    "ExtraTrees",
+    "HistGradientBoosting",
+    "XGBoost"
+  ],
+  "feature_sets": [
+    "core"
+  ],
+  "folds": 5,
+  "site_round_decimals": 3,
+  "buffer_km": 80.0,
+  "buffer_method": "exclude every training site whose nearest test-site distance is below buffer_km",
+  "python": "3.13.14 (tags/v3.13.14:fd17997, Jun 10 2026, 13:03:48) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "pandas": "3.1.0",
+  "numpy": "2.5.4",
+  "scikit_learn": "1.9.1",
+  "xgboost": "3.4.1",
+  "notes": [
+    "Primary feature set 'core' excludes the questionable original EY PET and Landsat columns.",
+    "legacy_pet, legacy_landsat and legacy_all are diagnostic only; see reports/ey_dataset_notes.md.",
+    "GroupKFold by rounded coordinates is not equivalent to the official challenge's distant-site generalization.",
+    "Buffered scores are a sensitivity check; inspect fold sizes and excluded site counts.",
+    "DRP actual values at 10 and 20 may represent changing reporting limits; see drp_actual_gt_20_metrics.csv.",
+    "No outlier rows were removed and no target transformation was applied."
+  ]
+}

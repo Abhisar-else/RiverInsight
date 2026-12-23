@@ -1,0 +1,85 @@
+model,target,feature_set,feature,importance_type,value
+Ridge,Total Alkalinity,core,Latitude,ridge_coefficient,36.15827748455615
+Ridge,Total Alkalinity,core,Longitude,ridge_coefficient,-19.651233408778456
+Ridge,Total Alkalinity,core,year,ridge_coefficient,-0.6148112477925328
+Ridge,Total Alkalinity,core,month_sin,ridge_coefficient,-0.2328472378685979
+Ridge,Total Alkalinity,core,month_cos,ridge_coefficient,5.694332360019585
+Ridge,Total Alkalinity,core,doy_sin,ridge_coefficient,-9.261320761130838
+Ridge,Total Alkalinity,core,doy_cos,ridge_coefficient,-11.462923029621226
+RandomForest,Total Alkalinity,core,Latitude,feature_importance,0.3891873048867136
+RandomForest,Total Alkalinity,core,Longitude,feature_importance,0.4410146278969149
+RandomForest,Total Alkalinity,core,year,feature_importance,0.044598082952476074
+RandomForest,Total Alkalinity,core,month_sin,feature_importance,0.0059319684392551
+RandomForest,Total Alkalinity,core,month_cos,feature_importance,0.017947732885784735
+RandomForest,Total Alkalinity,core,doy_sin,feature_importance,0.05767555515429519
+RandomForest,Total Alkalinity,core,doy_cos,feature_importance,0.043644727784560244
+ExtraTrees,Total Alkalinity,core,Latitude,feature_importance,0.3611594741724246
+ExtraTrees,Total Alkalinity,core,Longitude,feature_importance,0.4888626004558264
+ExtraTrees,Total Alkalinity,core,year,feature_importance,0.05338464891195197
+ExtraTrees,Total Alkalinity,core,month_sin,feature_importance,0.016594396787803174
+ExtraTrees,Total Alkalinity,core,month_cos,feature_importance,0.02584327109280323
+ExtraTrees,Total Alkalinity,core,doy_sin,feature_importance,0.03113193133962775
+ExtraTrees,Total Alkalinity,core,doy_cos,feature_importance,0.02302367723956278
+XGBoost,Total Alkalinity,core,Latitude,feature_importance,0.3155001699924469
+XGBoost,Total Alkalinity,core,Longitude,feature_importance,0.3673160672187805
+XGBoost,Total Alkalinity,core,year,feature_importance,0.03389618545770645
+XGBoost,Total Alkalinity,core,month_sin,feature_importance,0.029436400160193443
+XGBoost,Total Alkalinity,core,month_cos,feature_importance,0.12304212152957916
+XGBoost,Total Alkalinity,core,doy_sin,feature_importance,0.08933380246162415
+XGBoost,Total Alkalinity,core,doy_cos,feature_importance,0.04147519916296005
+Ridge,Electrical Conductance,core,Latitude,ridge_coefficient,139.28079160975676
+Ridge,Electrical Conductance,core,Longitude,ridge_coefficient,-159.89921189038438
+Ridge,Electrical Conductance,core,year,ridge_coefficient,18.499938121963908
+Ridge,Electrical Conductance,core,month_sin,ridge_coefficient,-6.1937386476888125
+Ridge,Electrical Conductance,core,month_cos,ridge_coefficient,-7.453088307817937
+Ridge,Electrical Conductance,core,doy_sin,ridge_coefficient,-27.570093336454246
+Ridge,Electrical Conductance,core,doy_cos,ridge_coefficient,-22.02107018093562
+RandomForest,Electrical Conductance,core,Latitude,feature_importance,0.3577400720194685
+RandomForest,Electrical Conductance,core,Longitude,feature_importance,0.48158585779986013
+RandomForest,Electrical Conductance,core,year,feature_importance,0.048357674905977345
+RandomForest,Electrical Conductance,core,month_sin,feature_importance,0.008037131880375165
+RandomForest,Electrical Conductance,core,month_cos,feature_importance,0.014202758566503096
+RandomForest,Electrical Conductance,core,doy_sin,feature_importance,0.052001789499085606
+RandomForest,Electrical Conductance,core,doy_cos,feature_importance,0.038074715328730205
+ExtraTrees,Electrical Conductance,core,Latitude,feature_importance,0.3519644331583943
+ExtraTrees,Electrical Conductance,core,Longitude,feature_importance,0.5072957553798751
+ExtraTrees,Electrical Conductance,core,year,feature_importance,0.060793721579414234
+ExtraTrees,Electrical Conductance,core,month_sin,feature_importance,0.015644594211484595
+ExtraTrees,Electrical Conductance,core,month_cos,feature_importance,0.01950387605181288
+ExtraTrees,Electrical Conductance,core,doy_sin,feature_importance,0.02564573232086036
+ExtraTrees,Electrical Conductance,core,doy_cos,feature_importance,0.019151887298158515
+XGBoost,Electrical Conductance,core,Latitude,feature_importance,0.33176034688949585
+XGBoost,Electrical Conductance,core,Longitude,feature_importance,0.4234880805015564
+XGBoost,Electrical Conductance,core,year,feature_importance,0.04573174938559532
+XGBoost,Electrical Conductance,core,month_sin,feature_importance,0.021901734173297882
+XGBoost,Electrical Conductance,core,month_cos,feature_importance,0.09237860143184662
+XGBoost,Electrical Conductance,core,doy_sin,feature_importance,0.05981476604938507
+XGBoost,Electrical Conductance,core,doy_cos,feature_importance,0.024924641475081444
+Ridge,Dissolved Reactive Phosphorus,core,Latitude,ridge_coefficient,20.171226527640194
+Ridge,Dissolved Reactive Phosphorus,core,Longitude,ridge_coefficient,-11.502674632484101
+Ridge,Dissolved Reactive Phosphorus,core,year,ridge_coefficient,2.9042207952953123
+Ridge,Dissolved Reactive Phosphorus,core,month_sin,ridge_coefficient,5.261884631423066
+Ridge,Dissolved Reactive Phosphorus,core,month_cos,ridge_coefficient,4.169272691545293
+Ridge,Dissolved Reactive Phosphorus,core,doy_sin,ridge_coefficient,-5.2269323300679265
+Ridge,Dissolved Reactive Phosphorus,core,doy_cos,ridge_coefficient,1.2755045600850907
+RandomForest,Dissolved Reactive Phosphorus,core,Latitude,feature_importance,0.3492940160634208
+RandomForest,Dissolved Reactive Phosphorus,core,Longitude,feature_importance,0.31310575399740287
+RandomForest,Dissolved Reactive Phosphorus,core,year,feature_importance,0.11654269388906031
+RandomForest,Dissolved Reactive Phosphorus,core,month_sin,feature_importance,0.018975314923095905
+RandomForest,Dissolved Reactive Phosphorus,core,month_cos,feature_importance,0.021527334492600105
+RandomForest,Dissolved Reactive Phosphorus,core,doy_sin,feature_importance,0.08733363645499942
+RandomForest,Dissolved Reactive Phosphorus,core,doy_cos,feature_importance,0.09322125017942065
+ExtraTrees,Dissolved Reactive Phosphorus,core,Latitude,feature_importance,0.34823987874638135
+ExtraTrees,Dissolved Reactive Phosphorus,core,Longitude,feature_importance,0.34873540922261853
+ExtraTrees,Dissolved Reactive Phosphorus,core,year,feature_importance,0.13600199653848744
+ExtraTrees,Dissolved Reactive Phosphorus,core,month_sin,feature_importance,0.03952443666269621
+ExtraTrees,Dissolved Reactive Phosphorus,core,month_cos,feature_importance,0.0386527780007075
+ExtraTrees,Dissolved Reactive Phosphorus,core,doy_sin,feature_importance,0.04632495900234415
+ExtraTrees,Dissolved Reactive Phosphorus,core,doy_cos,feature_importance,0.04252054182676477
+XGBoost,Dissolved Reactive Phosphorus,core,Latitude,feature_importance,0.39711737632751465
+XGBoost,Dissolved Reactive Phosphorus,core,Longitude,feature_importance,0.3405951261520386
+XGBoost,Dissolved Reactive Phosphorus,core,year,feature_importance,0.06963536143302917
+XGBoost,Dissolved Reactive Phosphorus,core,month_sin,feature_importance,0.03578098118305206
+XGBoost,Dissolved Reactive Phosphorus,core,month_cos,feature_importance,0.07842212915420532
+XGBoost,Dissolved Reactive Phosphorus,core,doy_sin,feature_importance,0.032060619443655014
+XGBoost,Dissolved Reactive Phosphorus,core,doy_cos,feature_importance,0.0463884137570858
