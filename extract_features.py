@@ -47,6 +47,25 @@ QA_FILL = 1 << 0       # no image data (the empty collar of a scene)
 QA_WATER = 1 << 7
 MAX_CONSECUTIVE_ERRORS = 10
 
+def qa_radsat_bad_mask(platform: str) -> int:
+    """QA_RADSAT bits to exclude for the reflectance bands used here."""
+    platform = platform.lower()
+
+    if platform in ("landsat-8", "landsat-9"):
+        # Selected bands: SR_B2 through SR_B7.
+        # Also exclude terrain-occluded pixels (bit 11).
+        bad_bits = (*range(1, 7), 11)
+
+    elif platform in ("landsat-5", "landsat-7"):
+        # Selected bands: SR_B1, SR_B2, SR_B3, SR_B4, SR_B5, SR_B7.
+        # Also exclude dropped pixels (bit 9).
+        bad_bits = (*range(0, 5), 6, 9)
+
+    else:
+        raise ValueError(f"Unsupported Landsat platform for QA_RADSAT: {platform}")
+
+    return sum(1 << bit for bit in bad_bits)
+
 # checklist (Earth Engine) name -> Planetary Computer variable, and units
 TERRACLIMATE_VARS = {"pr": "ppt", "tmmx": "tmax", "tmmn": "tmin", "aet": "aet", "pet": "pet",
                      "def": "def", "soil": "soil", "pdsi": "pdsi"}
@@ -377,10 +396,21 @@ class LandsatConfig:
     buffer_m: float = 90.0
 
     def settings(self) -> dict:
-        return {"collection": LANDSAT_COLLECTION, "platforms": list(self.platforms),
-                "lookback_days": self.lookback_days, "max_scene_cloud": self.max_scene_cloud,
-                "min_clear": self.min_clear, "buffer_m": self.buffer_m,
-                "scale": LANDSAT_SCALE, "offset": LANDSAT_OFFSET, "qa_bad_bits": QA_BAD}
+        return {
+            "collection": LANDSAT_COLLECTION,
+            "platforms": list(self.platforms),
+            "lookback_days": self.lookback_days,
+            "max_scene_cloud": self.max_scene_cloud,
+            "min_clear": self.min_clear,
+            "buffer_m": self.buffer_m,
+            "scale": LANDSAT_SCALE,
+            "offset": LANDSAT_OFFSET,
+            "qa_bad_bits": QA_BAD,
+            "qa_radsat_bad_bits": {
+                platform: qa_radsat_bad_mask(platform)
+                for platform in self.platforms
+            },
+        }
 
 
 @dataclass(frozen=True)
@@ -407,37 +437,66 @@ def landsat_sample(s: Sample, cfg: LandsatConfig, search, read) -> tuple[dict, l
     """
     row = {"sample_id": s.id, "sample_date": s.day.isoformat(), "latitude": f"{s.lat:.6f}",
            "longitude": f"{s.lon:.6f}", "status": "no_scene"}
+
     start = s.day - timedelta(days=cfg.lookback_days)
+
     scenes = sorted((sc for sc in search(s.lat, s.lon, start, s.day)
                      if start <= sc.when <= s.day and sc.category in (None, "T1")),
                     key=lambda sc: (sc.when, sc.id), reverse=True)
+
     log: list[dict] = []
+
     for sc in scenes:
         entry = {"sample_id": s.id, "scene_id": sc.id, "scene_date": sc.when.isoformat(),
-                 "platform": sc.platform, "scene_cloud_pct": cell(sc.cloud), "clear_fraction": "", "outcome": ""}
+                 "platform": sc.platform, "scene_cloud_pct": cell(sc.cloud),
+                 "clear_fraction": "", "outcome": ""}
         log.append(entry)
+
         qa = read(sc.assets["qa_pixel"], s.lat, s.lon, cfg.buffer_m)
+
         if qa is None:
             entry["outcome"] = "outside_raster"
             continue
-        clear = (qa & QA_BAD) == 0
+
+        qa_radsat = read(sc.assets["qa_radsat"], s.lat, s.lon, cfg.buffer_m)
+
+        if qa_radsat is None or qa_radsat.shape != qa.shape:
+            raise ValueError(
+                f"{sc.id}: QA_RADSAT window is missing or does not match QA_PIXEL"
+            )
+
+        radsat_bad = qa_radsat_bad_mask(sc.platform)
+
+        clear = ((qa & QA_BAD) == 0) & ((qa_radsat & radsat_bad) == 0)
+
         fraction = float(clear.mean())
+
         entry["clear_fraction"] = f"{fraction:.3f}"
+
         if fraction < cfg.min_clear:
             entry["outcome"] = "fill_only" if (qa & QA_FILL).all() else "too_cloudy"
             continue
+
         medians: dict[str, float] = {}
+
         for band, asset in LANDSAT_BANDS.items():
             dn = read(sc.assets[asset], s.lat, s.lon, cfg.buffer_m)
+
             if dn is None or dn.shape != qa.shape:
                 raise ValueError(f"{sc.id}: the {asset} window does not match the QA window")
-            usable = clear & (dn != 0)           # DN 0 is the fill value of the reflectance bands
+
+            usable = clear & (dn != 0)
+
             if not usable.any():
                 break
+
             medians[band] = float(np.median(dn[usable])) * LANDSAT_SCALE + LANDSAT_OFFSET
+
         else:
             entry["outcome"] = "used"
+
             green, red, nir, swir1 = (medians[b] for b in ("SR_B3", "SR_B4", "SR_B5", "SR_B6"))
+
             row.update(
                 status="ok", scene_id=sc.id, scene_date=sc.when.isoformat(), days_before=(s.day - sc.when).days,
                 platform=sc.platform, scene_cloud_pct=cell(sc.cloud), n_pixels=int(qa.size),
@@ -445,15 +504,20 @@ def landsat_sample(s: Sample, cfg: LandsatConfig, search, read) -> tuple[dict, l
                 water_fraction=f"{float(((qa & QA_WATER) != 0)[clear].mean()):.3f}",
                 NDWI=cell(norm_diff(green, nir)), MNDWI=cell(norm_diff(green, swir1)),
                 NDVI=cell(norm_diff(nir, red)))
+
             row.update({band: cell(value) for band, value in medians.items()})
+
             return row, log
+
         entry["outcome"] = "no_valid_pixels"
+
     if scenes:
         row["status"] = "no_clear_scene"
         row["note"] = f"{len(scenes)} scene(s) found, none with {cfg.min_clear:.0%} clear pixels in the window"
     else:
         row["note"] = (f"no {'/'.join(cfg.platforms)} scene in the {cfg.lookback_days} days up to the sample date "
                        f"(scene cloud < {cfg.max_scene_cloud:g}%)")
+
     return row, log
 
 
@@ -517,7 +581,7 @@ def stac_searcher(client, cfg: LandsatConfig):
             query={"platform": {"in": list(cfg.platforms)}, "eo:cloud_cover": {"lt": cfg.max_scene_cloud}})
         scenes = []
         for item in found.items():
-            names = list(LANDSAT_BANDS.values()) + ["qa_pixel"]
+            names = list(LANDSAT_BANDS.values()) + ["qa_pixel", "qa_radsat"]
             if item.datetime is None or any(n not in item.assets for n in names):
                 continue
             scenes.append(Scene(
@@ -809,14 +873,48 @@ def run_check(args) -> int:
     def read_scene():
         cache = DatasetCache()
         try:
-            qa = window_reader(cache)(scenes[0].assets["qa_pixel"], 39.1, -75.5, 90)
+            read = window_reader(cache)
+
+            qa = read(
+                scenes[0].assets["qa_pixel"],
+                39.1, -75.5, 90
+            )
+            qa_radsat = read(
+                scenes[0].assets["qa_radsat"],
+                39.1, -75.5, 90
+            )
+
+            if qa is None or qa_radsat is None:
+                raise RuntimeError(
+                    "QA_PIXEL or QA_RADSAT window is outside the scene"
+                )
+
+            if qa.shape != qa_radsat.shape:
+                raise RuntimeError(
+                    f"QA shape mismatch: QA_PIXEL {qa.shape}, "
+                    f"QA_RADSAT {qa_radsat.shape}"
+                )
+
+            radsat_bad = qa_radsat_bad_mask(scenes[0].platform)
+
+            clear = (
+                ((qa & QA_BAD) == 0)
+                & ((qa_radsat & radsat_bad) == 0)
+            )
+
+            return (
+                f"QA windows {qa.shape}, "
+                f"{float(clear.mean()):.0%} clear "
+                f"(QA_PIXEL + QA_RADSAT, "
+                f"{scenes[0].platform})"
+            )
         finally:
             cache.close()
-        return "point outside the scene" if qa is None else f"QA window {qa.shape}, {float(((qa & QA_BAD) == 0).mean()):.0%} clear"
-
     step("search the STAC API", find_scene)
+
     if scenes:
         step("read pixels from a scene", read_scene)
+
 
     say("\nTerraClimate via Planetary Computer")
     holder: dict = {}
@@ -824,15 +922,39 @@ def run_check(args) -> int:
     def open_ds():
         holder["ds"] = open_terraclimate()
         t = holder["ds"]["time"].values
-        return f"{len(t)} months, {str(t[0])[:7]} to {str(t[-1])[:7]}, ppt chunks {chunk_shape(holder['ds']['ppt'])}"
+        return (
+            f"{len(t)} months, {str(t[0])[:7]} to "
+            f"{str(t[-1])[:7]}, ppt chunks "
+            f"{chunk_shape(holder['ds']['ppt'])}"
+        )
 
     def one_value():
-        row = terraclimate_rows([Sample("check", 39.1, -75.5, date(2020, 6, 15))], holder["ds"], ["pr"])[0]
-        return f"precipitation in 2020-06 at {row.get('grid_lat')}, {row.get('grid_lon')}: {row.get('pr')} mm"
+        row = terraclimate_rows(
+            [Sample("check", 39.1, -75.5, date(2020, 6, 15))],
+            holder["ds"],
+            ["pr"]
+        )[0]
+
+        return (
+            f"precipitation in 2020-06 at "
+            f"{row.get('grid_lat')}, {row.get('grid_lon')}: "
+            f"{row.get('pr')} mm"
+        )
+
+    def close_ds():
+        ds = holder.pop("ds", None)
+        if ds is not None:
+            ds.close()
+        return "TerraClimate dataset closed"
 
     step("open the zarr store", open_ds)
-    if "ds" in holder:
-        step("read one value", one_value)
+
+    try:
+        if "ds" in holder:
+            step("read one value", one_value)
+    finally:
+        if "ds" in holder:
+            step("close the zarr store", close_ds)
 
     say("\nAll checks passed." if not failures else f"\n{len(failures)} check(s) failed: {', '.join(failures)}")
     return 0 if not failures else 1
